@@ -97,10 +97,10 @@
   },
   "BRSAN.IS": {
     "stage": "WATCH",
-    "score": 54.9,
-    "rvol": 1.2929483745725472,
-    "close": 641.0,
-    "date": "2026-11-27 23:40:11",
+    "score": 60.3,
+    "rvol": 1.2298274589576914,
+    "close": 668.5,
+    "date": "2026-11-30 21:14:33",
     "position": null
   },
   "BIMAS.IS": {
@@ -159,7 +159,7 @@
     "date": "2026-10-21 19:29:53",
     "position": null
   },
-  "__perf_last_sent__": "2026-11-23",
+  "__perf_last_sent__": "2026-11-30",
   "GARAN.IS": {
     "stage": "WATCH",
     "score": 75.4,
@@ -307,14 +307,6 @@
     "date": "2026-11-09 23:50:40",
     "position": null
   },
-  "UNLU.IS": {
-    "stage": "WATCH",
-    "score": 76.9,
-    "rvol": 4.344547311273177,
-    "close": 14.75,
-    "date": "2026-09-28 08:24:48",
-    "position": null
-  },
   "TUPRS.IS": {
     "stage": "WATCH",
     "score": 47.6,
@@ -352,23 +344,23 @@
     "score": 70.7,
     "rvol": 0.6991684139826871,
     "close": 287.75,
-    "date": "2026-11-27 18:05:58",
+    "date": "2026-11-30 21:14:30",
     "position": null
   },
   "AKSA.IS": {
     "stage": "WATCH",
-    "score": 80.6,
-    "rvol": 1.4909993158713066,
-    "close": 11.5,
-    "date": "2026-11-27 23:40:11",
+    "score": 72.0,
+    "rvol": 1.2737300302540893,
+    "close": 11.420000076293945,
+    "date": "2026-11-30 21:14:30",
     "position": null
   },
   "KRGYO.IS": {
     "stage": "WATCH",
-    "score": 54.3,
-    "rvol": 0.7877301704664782,
-    "close": 3.319999933242798,
-    "date": "2026-11-27 23:40:11",
+    "score": 62.5,
+    "rvol": 0.8426923861433162,
+    "close": 3.390000104904175,
+    "date": "2026-11-30 21:14:33",
     "position": null
   }
 }
