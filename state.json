@@ -23,22 +23,6 @@
     "date": "2026-12-12 07:49:04",
     "position": null
   },
-  "VAKBN.IS": {
-    "stage": "WATCH",
-    "score": 80.4,
-    "rvol": 0.6925396116095276,
-    "close": 34.08000183105469,
-    "date": "2026-10-15 19:20:23",
-    "position": null
-  },
-  "AGHOL.IS": {
-    "stage": "WATCH",
-    "score": 58.4,
-    "rvol": 1.2456995990151962,
-    "close": 32.36000061035156,
-    "date": "2026-10-14 19:37:43",
-    "position": null
-  },
   "DOCO.IS": {
     "stage": "WATCH",
     "score": 73.1,
@@ -63,14 +47,6 @@
     "date": "2026-10-20 19:31:10",
     "position": null
   },
-  "AYGAZ.IS": {
-    "stage": "WATCH",
-    "score": 63.2,
-    "rvol": 0.4966529276294471,
-    "close": 291.5,
-    "date": "2026-10-14 19:37:43",
-    "position": null
-  },
   "KCHOL.IS": {
     "stage": "WATCH",
     "score": 61.3,
@@ -89,10 +65,10 @@
   },
   "BRSAN.IS": {
     "stage": "WATCH",
-    "score": 66.9,
-    "rvol": 1.2328006787127288,
-    "close": 658.0,
-    "date": "2026-12-12 07:49:04",
+    "score": 62.4,
+    "rvol": 0.729433379903021,
+    "close": 652.0,
+    "date": "2026-12-15 04:56:51",
     "position": null
   },
   "BIMAS.IS": {
@@ -105,10 +81,10 @@
   },
   "MPARK.IS": {
     "stage": "WATCH",
-    "score": 66.5,
-    "rvol": 0.9052141894737578,
-    "close": 439.5,
-    "date": "2026-12-12 07:49:04",
+    "score": 76.9,
+    "rvol": 1.0003905568578042,
+    "close": 439.75,
+    "date": "2026-12-15 04:56:44",
     "position": null
   },
   "RYGYO.IS": {
@@ -151,13 +127,13 @@
     "date": "2026-10-21 19:29:53",
     "position": null
   },
-  "__perf_last_sent__": "2026-12-07",
+  "__perf_last_sent__": "2026-12-15",
   "GARAN.IS": {
     "stage": "WATCH",
-    "score": 60.8,
-    "rvol": 0.6832837821121629,
-    "close": 139.5,
-    "date": "2026-12-08 04:34:23",
+    "score": 69.2,
+    "rvol": 0.9180642767582063,
+    "close": 138.8000030517578,
+    "date": "2026-12-15 04:56:48",
     "position": null
   },
   "TRGYO.IS": {
@@ -259,14 +235,6 @@
       "closed_date": "2026-10-23"
     }
   ],
-  "YGGYO.IS": {
-    "stage": "WATCH",
-    "score": 67.0,
-    "rvol": 1.6643812727363534,
-    "close": 211.89999389648438,
-    "date": "2026-10-15 13:20:33",
-    "position": null
-  },
   "YKBNK.IS": {
     "stage": "WATCH",
     "score": 72.0,
@@ -308,11 +276,11 @@
     "position": null
   },
   "TAVHL.IS": {
-    "stage": "WATCH",
-    "score": 68.3,
-    "rvol": 0.7053213166514577,
-    "close": 286.0,
-    "date": "2026-12-09 01:25:25",
+    "stage": "SETUP",
+    "score": 83.2,
+    "rvol": 1.4420489676896908,
+    "close": 291.25,
+    "date": "2026-12-15 04:56:41",
     "position": null
   },
   "AKSA.IS": {
@@ -329,6 +297,14 @@
     "rvol": 0.5609781084917267,
     "close": 3.309999942779541,
     "date": "2026-12-08 04:34:23",
+    "position": null
+  },
+  "INVES.IS": {
+    "stage": "WATCH",
+    "score": 64.0,
+    "rvol": 4.914392540409913,
+    "close": 704.0,
+    "date": "2026-12-15 04:56:51",
     "position": null
   }
 }
