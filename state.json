@@ -16,11 +16,11 @@
     "position": null
   },
   "AHGAZ.IS": {
-    "stage": "WATCH",
-    "score": 76.9,
+    "stage": "SETUP",
+    "score": 83.0,
     "rvol": 0.8443366304921583,
-    "close": 47.97999954223633,
-    "date": "2026-12-15 12:09:42",
+    "close": 47.79999923706055,
+    "date": "2026-12-16 03:39:48",
     "position": null
   },
   "DOCO.IS": {
@@ -65,26 +65,26 @@
   },
   "BRSAN.IS": {
     "stage": "WATCH",
-    "score": 62.4,
-    "rvol": 0.729433379903021,
-    "close": 652.0,
-    "date": "2026-12-15 04:56:51",
+    "score": 64.4,
+    "rvol": 0.9583691350061716,
+    "close": 667.5,
+    "date": "2026-12-16 03:39:55",
     "position": null
   },
   "BIMAS.IS": {
     "stage": "WATCH",
-    "score": 45.5,
-    "rvol": 1.000720140149523,
-    "close": 394.5,
-    "date": "2026-11-17 23:04:49",
+    "score": 67.6,
+    "rvol": 1.3093979061353576,
+    "close": 388.0,
+    "date": "2026-12-16 03:39:52",
     "position": null
   },
   "MPARK.IS": {
     "stage": "WATCH",
-    "score": 88.4,
+    "score": 86.0,
     "rvol": 1.2961973052989741,
-    "close": 454.75,
-    "date": "2026-12-15 12:09:39",
+    "close": 447.75,
+    "date": "2026-12-16 03:39:48",
     "position": null
   },
   "RYGYO.IS": {
@@ -129,11 +129,11 @@
   },
   "__perf_last_sent__": "2026-12-15",
   "GARAN.IS": {
-    "stage": "SETUP",
-    "score": 74.0,
+    "stage": "WATCH",
+    "score": 66.0,
     "rvol": 0.8100416313930764,
-    "close": 139.10000610351562,
-    "date": "2026-12-15 12:09:39",
+    "close": 137.8000030517578,
+    "date": "2026-12-16 03:39:55",
     "position": null
   },
   "TRGYO.IS": {
@@ -277,10 +277,10 @@
   },
   "TAVHL.IS": {
     "stage": "WATCH",
-    "score": 73.0,
+    "score": 71.4,
     "rvol": 0.8104157518140354,
-    "close": 286.75,
-    "date": "2026-12-15 12:09:42",
+    "close": 286.0,
+    "date": "2026-12-16 03:39:48",
     "position": null
   },
   "AKSA.IS": {
@@ -301,18 +301,18 @@
   },
   "INVES.IS": {
     "stage": "WATCH",
-    "score": 73.2,
+    "score": 68.6,
     "rvol": 1.1660119838509677,
-    "close": 734.5,
-    "date": "2026-12-15 12:09:42",
+    "close": 761.0,
+    "date": "2026-12-16 03:39:48",
     "position": null
   },
   "DZGYO.IS": {
     "stage": "WATCH",
     "score": 71.8,
     "rvol": 0.7039732652338104,
-    "close": 7.960000038146973,
-    "date": "2026-12-15 12:09:42",
+    "close": 7.789999961853027,
+    "date": "2026-12-16 03:39:48",
     "position": null
   },
   "PGSUS.IS": {
