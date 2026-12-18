@@ -16,11 +16,11 @@
     "position": null
   },
   "AHGAZ.IS": {
-    "stage": "SETUP",
-    "score": 83.2,
+    "stage": "WATCH",
+    "score": 68.4,
     "rvol": 0.6458164313006861,
-    "close": 48.65999984741211,
-    "date": "2026-12-17 19:54:20",
+    "close": 44.880001068115234,
+    "date": "2026-12-18 14:55:01",
     "position": null
   },
   "DOCO.IS": {
@@ -40,11 +40,11 @@
     "position": null
   },
   "ALARK.IS": {
-    "stage": "SETUP",
-    "score": 68.6,
+    "stage": "WATCH",
+    "score": 65.8,
     "rvol": 0.7445704182485738,
-    "close": 105.5999984741211,
-    "date": "2026-12-17 19:54:20",
+    "close": 106.5999984741211,
+    "date": "2026-12-18 14:55:04",
     "position": null
   },
   "KCHOL.IS": {
@@ -65,26 +65,26 @@
   },
   "BRSAN.IS": {
     "stage": "WATCH",
-    "score": 67.0,
+    "score": 67.5,
     "rvol": 1.1350739598871527,
-    "close": 697.0,
-    "date": "2026-12-17 19:54:20",
+    "close": 690.0,
+    "date": "2026-12-18 14:55:01",
     "position": null
   },
   "BIMAS.IS": {
     "stage": "WATCH",
-    "score": 77.3,
+    "score": 70.9,
     "rvol": 1.2110551889225758,
-    "close": 392.25,
-    "date": "2026-12-17 19:54:20",
+    "close": 391.5,
+    "date": "2026-12-18 14:54:57",
     "position": null
   },
   "MPARK.IS": {
     "stage": "WATCH",
-    "score": 71.2,
+    "score": 71.5,
     "rvol": 1.2036179928997717,
-    "close": 442.0,
-    "date": "2026-12-17 19:54:20",
+    "close": 437.5,
+    "date": "2026-12-18 14:54:57",
     "position": null
   },
   "RYGYO.IS": {
@@ -129,11 +129,11 @@
   },
   "__perf_last_sent__": "2026-12-15",
   "GARAN.IS": {
-    "stage": "SETUP",
-    "score": 77.9,
-    "rvol": 0.7960027185991347,
-    "close": 138.6999969482422,
-    "date": "2026-12-17 19:54:20",
+    "stage": "WATCH",
+    "score": 74.3,
+    "rvol": 0.8123522934700295,
+    "close": 139.39999389648438,
+    "date": "2026-12-18 14:54:57",
     "position": null
   },
   "TRGYO.IS": {
@@ -317,10 +317,10 @@
   },
   "PGSUS.IS": {
     "stage": "WATCH",
-    "score": 81.4,
+    "score": 76.4,
     "rvol": 1.1140531774027125,
-    "close": 165.60000610351562,
-    "date": "2026-12-17 19:54:20",
+    "close": 166.6999969482422,
+    "date": "2026-12-18 14:54:54",
     "position": null
   }
 }
